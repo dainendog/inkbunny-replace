@@ -1,0 +1,18 @@
+ADD TO THE TOP
+==============
+
+Whatever you write under the line at the bottom of this file is placed at the very top
+of every description, followed by one empty line.
+
+  - Leave it empty if you don't want anything added at the top.
+  - It can have several lines, links and codes like [b] or [url=...].
+  - It is never added twice: if a description already starts with it, that one is
+    skipped. So it is safe to use the tool again later.
+  - Want to change it later? Put the OLD text in "Find and replace.txt" under FIND,
+    with nothing under REPLACE WITH (that removes it), and write the NEW text here.
+    Both can be done at the same time.
+  - Don't change the line with ===== signs. Everything under it is used exactly as
+    you write it.
+
+======= WRITE YOUR TEXT BELOW THIS LINE =======
+

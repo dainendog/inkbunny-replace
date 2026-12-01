@@ -1,0 +1,48 @@
+FIND AND REPLACE
+================
+
+Use this file to swap one piece of text for another in all your submissions at once.
+For example, to update a link that moved to a new address, like SubscribeStar did
+when it changed from subscribestar.adult to subscribestar.art.
+
+How to fill it in:
+
+  1. On Inkbunny, open one of your submissions and click "Edit".
+     Copy the old text from the description box THERE, not from the normal page.
+     The edit box shows the real text, with codes like [b] and [url=...], and the
+     text you write here must match that real text.
+
+  2. Paste it under the line that says FIND.
+
+  3. Under the line that says REPLACE WITH, write the new text.
+     Leave it empty if you just want to delete the old text.
+
+  4. Need more than one swap? Copy the two lines (FIND and REPLACE WITH) again,
+     below the ones you already have, and fill them in. They are done in order,
+     from top to bottom.
+
+Good to know:
+  - The text can have several lines, links and codes like [b] or [url=...].
+  - It must match EXACTLY, including spaces and line breaks. If the preview says
+    some text was "found nowhere", copy it again from the Edit page.
+  - Empty lines right under FIND or REPLACE WITH, and at the end, are ignored, so you
+    can leave some space to make it easier to read.
+  - Don't change the lines with ===== signs, only the text between them.
+  - Leave everything empty if you only want to use "Add to top" or "Add to bottom".
+
+Example (this one is just to look at, it is not used because it is above the line):
+
+===== FIND =====
+[url=https://subscribestar.adult/dainendog]Support me on SubscribeStar[/url]
+
+===== REPLACE WITH =====
+[url=https://subscribestar.art/dainendog]Support me on SubscribeStar[/url]
+
+======= WRITE YOUR TEXT BELOW THIS LINE =======
+
+===== FIND =====
+
+
+===== REPLACE WITH =====
+
+

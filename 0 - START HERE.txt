@@ -1,0 +1,73 @@
+IB-Replace: find and replace text in your Inkbunny submissions
+==============================================================
+
+USE AT YOUR OWN RISK
+  This tool really edits your submissions on Inkbunny, and Inkbunny itself has no
+  "undo". The tool saves a backup on your computer before every change, but it comes
+  with NO WARRANTY: the author is not responsible for any lost or broken text, problems
+  with your account, or any other harm that comes from using it. Always look at the
+  preview first, and keep your own backups.
+  This is an unofficial tool, not made by or affiliated with Inkbunny.
+
+
+WHAT IT DOES
+  - Changes a piece of text in all your submissions at once, for example a link
+    that moved to a new address (like subscribestar.adult to subscribestar.art).
+  - Can also add a fixed text at the top and/or at the bottom of every description.
+  - Only works on YOUR OWN submissions, with your own login.
+  - Before changing anything, it saves a copy of how each submission looked, so you
+    can always go back.
+
+
+BEFORE THE FIRST USE (only once)
+  1. On Inkbunny, turn on "Enable API Access":
+         https://inkbunny.net/account.php#misc
+  2. Double-click "1 - Preview changes (safe).bat" once. This first run gets the tool
+     ready and creates a file called "Login.txt", then stops.
+  3. Open "Login.txt" and write your Inkbunny username and password.
+  4. Recommended: make a full backup of your account first, with IB-Backup:
+         https://github.com/dainendog/inkbunny-backup
+
+
+EVERY TIME
+
+  Step 1. Say what you want to change. Fill in one, two or all three of these files
+          (each one explains itself at the top):
+              "Find and replace.txt"   swap an old text for a new one
+              "Add to top.txt"         add a text at the top of every description
+              "Add to bottom.txt"      add a text at the bottom of every description
+
+  Step 2. Double-click "1 - Preview changes (safe).bat"
+          NOTHING is changed on Inkbunny. A page opens in your browser showing every
+          submission that would change: removed lines in red, new lines in green.
+          Read it carefully. Wrong? Fix the .txt files and preview again.
+
+  Step 3. If everything looks right, double-click "2 - Apply changes.bat"
+          It shows the same page again and waits for you to type YES.
+          Then it saves a backup of each submission and changes them on Inkbunny.
+
+
+MADE A MISTAKE? No panic.
+  Double-click "3 - Restore from backup.bat" and choose:
+      1) Undo the last change
+      2) Undo an earlier change (choose the date)
+      3) Restore just one submission (choose the submission and the date)
+  It also shows you what will change and waits for YES.
+
+  The backups are in the "backups" folder: one folder per submission, one file per
+  date. They are plain text, so even without this tool you can open one in Notepad
+  and copy the text back on the submission's Edit page by hand.
+  Nothing in that folder is ever deleted. Please don't delete it either.
+
+
+TIPS
+  - The first time you apply changes, try it on one or two submissions only:
+    write their numbers in "Options.txt" (only_these), check them on Inkbunny,
+    then empty only_these and do the rest.
+  - If the preview says a text was "found nowhere", copy it again from the
+    submission's Edit page on Inkbunny. The normal page hides the codes like [url=...].
+  - If your account hides Mature or Adult submissions, they will not be found.
+    Turn those ratings on in your Inkbunny settings first.
+  - The first time, the tool may offer to install a small free program called "uv".
+    It is needed to run the tool. Say yes (Y).
+  - The "app" folder is the program itself. You don't need to open it.

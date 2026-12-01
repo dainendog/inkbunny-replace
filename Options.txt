@@ -1,0 +1,22 @@
+# OPTIONS
+# You usually don't need to change anything here.
+# Only change what comes after the = sign. Lines starting with # are just notes.
+
+# Only work on some submissions? Leave it empty to work on ALL of them.
+# Otherwise write their numbers or links, separated by commas, for example:
+#   only_these = 1234567, https://inkbunny.net/s/7654321
+# Tip: the first time you apply changes, try it on just one or two submissions.
+only_these =
+
+# Where should "Find and replace" look?  Any of: description, story, title
+# (separate them with commas). "story" is the text of writing submissions.
+find_in = description, story
+
+# Where should "Add to top" and "Add to bottom" go?  Any of: description, story
+# A submission that has no story text never gets one added.
+add_to = description
+
+# Should UPPER and lower case matter when finding?
+#   yes = "SubscribeStar" and "subscribestar" are different (safer)
+#   no  = they count as the same
+match_case = yes

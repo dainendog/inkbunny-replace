@@ -1,0 +1,6 @@
+# Personal files: never upload these
+Login.txt
+credentials.txt
+backups/
+Preview.html
+__pycache__/
